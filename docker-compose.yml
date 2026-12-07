@@ -1,0 +1,72 @@
+# Four services: the website, the API, PostgreSQL, and the sandbox.
+# The sandbox container has no network. It only sees the shared /sandbox folder.
+# Analysis scripts run there. They cannot reach Postgres or the internet.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: datapilot
+      POSTGRES_PASSWORD: datapilot
+      POSTGRES_DB: datapilot
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U datapilot -d datapilot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  sandbox:
+    build: ./sandbox
+    image: datapilot-sandbox
+    network_mode: none
+    volumes:
+      - sandbox_data:/sandbox
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import pathlib,time; p=pathlib.Path('/sandbox/heartbeat'); assert p.exists() and time.time()-p.stat().st_mtime<8",
+        ]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 10s
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://datapilot:datapilot@postgres:5432/datapilot
+      SANDBOX_MODE: docker
+      SANDBOX_ROOT: /sandbox/runs
+      DATA_DIR: /app/data
+      ENABLE_RAG: "false"
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      DEMO_MESSAGE_DELAY_MS: ${DEMO_MESSAGE_DELAY_MS:-550}
+      CORS_ORIGINS: http://localhost:5173,http://localhost:8080
+    ports:
+      - "8000:8000"
+    volumes:
+      - sandbox_data:/sandbox
+    depends_on:
+      postgres:
+        condition: service_healthy
+      sandbox:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  pg_data:
+  sandbox_data:

@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leafy greenhouse palette. Values are HSL channels so shadcn utilities can wrap them. */
+:root {
+  --background: 140 33% 96%;
+  --foreground: 152 42% 12%;
+  --card: 140 40% 99%;
+  --card-foreground: 152 42% 12%;
+  --primary: 152 59% 24%;
+  --primary-foreground: 140 40% 98%;
+  --secondary: 140 32% 90%;
+  --secondary-foreground: 152 42% 16%;
+  --muted: 140 24% 92%;
+  --muted-foreground: 152 12% 34%;
+  --accent: 140 32% 90%;
+  --accent-foreground: 152 42% 16%;
+  --destructive: 0 42% 42%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 146 22% 80%;
+  --input: 146 22% 80%;
+  --ring: 152 59% 24%;
+  --radius: 0.85rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #e7f2ea;
+  background-image:
+    radial-gradient(circle at 8% 0%, rgba(149, 213, 178, 0.45), transparent 28%),
+    radial-gradient(circle at 100% 8%, rgba(27, 67, 50, 0.08), transparent 26%),
+    linear-gradient(180deg, #f6fbf7 0%, #e4f0e8 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.stage-live {
+  animation: stage-pulse 1.6s ease-out infinite;
+}
+
+@keyframes stage-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(31, 122, 77, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 8px rgba(31, 122, 77, 0);
+  }
+}
