@@ -1,0 +1,910 @@
+order_date,region,category,product,units,unit_price,discount
+2026-01-02,North,Electronics,Smart Speaker,2,129.0,0.0
+2026-01-03,North,Home,Throw Blanket,3,35.0,0.0
+2026-01-04,North,Apparel,Rain Jacket,1,95.0,0.0
+2026-01-05,North,Grocery,Granola,2,8.5,0.05
+2026-01-06,South,Electronics,EarBuds X2,3,79.0,0.0
+2026-01-07,South,Home,Coffee Maker,1,89.0,0.0
+2026-01-08,South,Apparel,Running Shoes,2,110.0,0.0
+2026-01-09,South,Grocery,Sparkling Water,3,6.0,0.05
+2026-01-10,East,Electronics,USB-C Hub,1,45.0,0.0
+2026-01-11,East,Home,Desk Lamp,2,42.0,0.0
+2026-01-12,East,Apparel,Cotton Tee,3,25.0,0.0
+2026-01-13,East,Grocery,Olive Oil,1,18.0,0.05
+2026-01-14,West,Electronics,Smart Speaker,2,129.0,0.0
+2026-01-15,West,Home,Throw Blanket,3,35.0,0.0
+2026-01-16,West,Apparel,Rain Jacket,1,95.0,0.0
+2026-01-17,West,Grocery,Granola,2,8.5,0.05
+2026-02-01,East,Apparel,Rain Jacket,1,95.0,0.0
+2026-02-02,East,Grocery,Granola,2,8.5,0.05
+2026-02-03,West,Electronics,EarBuds X2,3,79.0,0.0
+2026-02-04,West,Home,Coffee Maker,1,89.0,0.0
+2026-02-05,West,Apparel,Running Shoes,2,110.0,0.0
+2026-02-06,West,Grocery,Sparkling Water,3,6.0,0.05
+2026-02-18,North,Electronics,EarBuds X2,3,79.0,0.0
+2026-02-19,North,Home,Coffee Maker,1,89.0,0.0
+2026-02-20,North,Apparel,Running Shoes,2,110.0,0.0
+2026-02-21,North,Grocery,Sparkling Water,3,6.0,0.05
+2026-02-22,South,Electronics,USB-C Hub,1,45.0,0.0
+2026-02-23,South,Home,Desk Lamp,2,42.0,0.0
+2026-02-24,South,Apparel,Cotton Tee,3,25.0,0.0
+2026-02-25,South,Grocery,Olive Oil,1,18.0,0.05
+2026-02-26,East,Electronics,Smart Speaker,2,129.0,0.0
+2026-02-27,East,Home,Throw Blanket,3,35.0,0.0
+2026-03-07,North,Electronics,USB-C Hub,1,45.0,0.0
+2026-03-08,North,Home,Desk Lamp,2,42.0,0.0
+2026-03-09,North,Apparel,Cotton Tee,3,25.0,0.0
+2026-03-10,North,Grocery,Olive Oil,1,18.0,0.05
+2026-03-11,South,Electronics,Smart Speaker,2,129.0,0.0
+2026-03-12,South,Home,Throw Blanket,3,35.0,0.0
+2026-03-13,South,Apparel,Rain Jacket,1,95.0,0.0
+2026-03-14,South,Grocery,Granola,2,8.5,0.05
+2026-03-15,East,Electronics,EarBuds X2,3,79.0,0.0
+2026-03-16,East,Home,Coffee Maker,1,89.0,0.0
+2026-03-17,East,Apparel,Running Shoes,2,110.0,0.0
+2026-03-18,East,Grocery,Sparkling Water,3,6.0,0.05
+2026-03-19,West,Electronics,USB-C Hub,1,45.0,0.0
+2026-03-20,West,Home,Desk Lamp,2,42.0,0.0
+2026-03-21,West,Apparel,Cotton Tee,3,25.0,0.0
+2026-03-22,West,Grocery,Olive Oil,1,18.0,0.05
+2026-04-01,South,Home,Coffee Maker,1,89.0,0.0
+2026-04-02,South,Apparel,Running Shoes,2,110.0,0.0
+2026-04-03,South,Grocery,Sparkling Water,3,6.0,0.05
+2026-04-04,East,Electronics,USB-C Hub,1,45.0,0.0
+2026-04-05,East,Home,Desk Lamp,2,42.0,0.0
+2026-04-06,East,Apparel,Cotton Tee,3,25.0,0.0
+2026-04-07,East,Grocery,Olive Oil,1,18.0,0.05
+2026-04-08,West,Electronics,Smart Speaker,2,129.0,0.0
+2026-04-09,West,Home,Throw Blanket,3,35.0,0.0
+2026-04-10,West,Apparel,Rain Jacket,1,95.0,0.0
+2026-04-11,West,Grocery,Granola,2,8.5,0.05
+2026-04-23,North,Electronics,Smart Speaker,2,129.0,0.0
+2026-04-24,North,Home,Throw Blanket,3,35.0,0.0
+2026-04-25,North,Apparel,Rain Jacket,1,95.0,0.0
+2026-04-26,North,Grocery,Granola,2,8.5,0.05
+2026-04-27,South,Electronics,EarBuds X2,3,79.0,0.0
+2026-05-12,North,Electronics,EarBuds X2,3,79.0,0.0
+2026-05-13,North,Home,Coffee Maker,1,89.0,0.0
+2026-05-14,North,Apparel,Running Shoes,2,110.0,0.0
+2026-05-15,North,Grocery,Sparkling Water,3,6.0,0.05
+2026-05-16,South,Electronics,USB-C Hub,1,45.0,0.0
+2026-05-17,South,Home,Desk Lamp,2,42.0,0.0
+2026-05-18,South,Apparel,Cotton Tee,3,25.0,0.0
+2026-05-19,South,Grocery,Olive Oil,1,18.0,0.05
+2026-05-20,East,Electronics,Smart Speaker,2,129.0,0.0
+2026-05-21,East,Home,Throw Blanket,3,35.0,0.0
+2026-05-22,East,Apparel,Rain Jacket,1,95.0,0.0
+2026-05-23,East,Grocery,Granola,2,8.5,0.05
+2026-05-24,West,Electronics,EarBuds X2,3,79.0,0.0
+2026-05-25,West,Home,Coffee Maker,1,89.0,0.0
+2026-05-26,West,Apparel,Running Shoes,2,110.0,0.0
+2026-05-27,West,Grocery,Sparkling Water,3,6.0,0.05
+2026-06-01,North,Electronics,USB-C Hub,1,45.0,0.0
+2026-06-02,North,Home,Desk Lamp,2,42.0,0.0
+2026-06-03,North,Apparel,Cotton Tee,3,25.0,0.0
+2026-06-04,North,Grocery,Olive Oil,1,18.0,0.05
+2026-06-05,South,Electronics,Smart Speaker,2,129.0,0.0
+2026-06-06,South,Home,Throw Blanket,3,35.0,0.0
+2026-06-07,South,Apparel,Rain Jacket,1,95.0,0.0
+2026-06-08,South,Grocery,Granola,2,8.5,0.05
+2026-06-09,East,Electronics,EarBuds X2,3,79.0,0.0
+2026-06-10,East,Home,Coffee Maker,1,89.0,0.0
+2026-06-11,East,Apparel,Running Shoes,2,110.0,0.0
+2026-06-12,East,Grocery,Sparkling Water,3,6.0,0.05
+2026-06-13,West,Electronics,USB-C Hub,1,45.0,0.0
+2026-06-14,West,Home,Desk Lamp,2,42.0,0.0
+2026-06-15,West,Apparel,Cotton Tee,3,25.0,0.0
+2026-06-16,West,Grocery,Olive Oil,1,18.0,0.05
+2026-07-01,East,Grocery,Olive Oil,1,18.0,0.05
+2026-07-02,West,Electronics,Smart Speaker,2,129.0,0.0
+2026-07-03,West,Home,Throw Blanket,3,35.0,0.0
+2026-07-04,West,Apparel,Rain Jacket,1,95.0,0.0
+2026-07-05,West,Grocery,Granola,2,8.5,0.05
+2026-07-17,North,Electronics,Smart Speaker,2,129.0,0.0
+2026-07-18,North,Home,Throw Blanket,3,35.0,0.0
+2026-07-19,North,Apparel,Rain Jacket,1,95.0,0.0
+2026-07-20,North,Grocery,Granola,2,8.5,0.05
+2026-07-21,South,Electronics,EarBuds X2,3,79.0,0.0
+2026-07-22,South,Home,Coffee Maker,1,89.0,0.0
+2026-07-23,South,Apparel,Running Shoes,2,110.0,0.0
+2026-07-24,South,Grocery,Sparkling Water,3,6.0,0.05
+2026-07-25,East,Electronics,USB-C Hub,1,45.0,0.0
+2026-07-26,East,Home,Desk Lamp,2,42.0,0.0
+2026-07-27,East,Apparel,Cotton Tee,3,25.0,0.0
+2026-08-01,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-01,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-01,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-01,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-01,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-01,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-01,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-01,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-01,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-01,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-01,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-01,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-01,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-01,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-01,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-01,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-01,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-01,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-01,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-01,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-01,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-01,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-01,South,Grocery,Granola,3,8.5,0.0
+2026-08-01,South,Grocery,Granola,3,8.5,0.0
+2026-08-01,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-01,West,Apparel,Running Shoes,1,110.0,0.1
+2026-08-01,West,Electronics,4K Monitor,2,299.0,0.05
+2026-08-01,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-01,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-01,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-01,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-01,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-02,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-02,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-02,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-02,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-02,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-02,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-02,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-02,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-02,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-02,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-02,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-02,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-02,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-02,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-02,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-02,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-02,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-02,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-02,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-02,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-02,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-02,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-02,South,Grocery,Granola,3,8.5,0.0
+2026-08-02,South,Grocery,Granola,3,8.5,0.0
+2026-08-02,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-02,West,Apparel,Running Shoes,1,110.0,0.1
+2026-08-02,West,Electronics,4K Monitor,2,299.0,0.05
+2026-08-02,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-02,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-02,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-02,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-02,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-03,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-03,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-03,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-03,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-03,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-03,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-03,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-03,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-03,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-03,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-03,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-03,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-03,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-03,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-03,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-03,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-03,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-03,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-03,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-03,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-03,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-03,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-03,South,Grocery,Granola,3,8.5,0.0
+2026-08-03,South,Grocery,Granola,3,8.5,0.0
+2026-08-03,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-03,West,Apparel,Running Shoes,1,110.0,0.1
+2026-08-03,West,Electronics,4K Monitor,2,299.0,0.05
+2026-08-03,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-03,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-03,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-03,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-03,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-04,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-04,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-04,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-04,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-04,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-04,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-04,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-04,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-04,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-04,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-04,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-04,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-04,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-04,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-04,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-04,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-04,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-04,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-04,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-04,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-04,South,Grocery,Granola,3,8.5,0.0
+2026-08-04,South,Grocery,Granola,3,8.5,0.0
+2026-08-04,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-04,West,Apparel,Running Shoes,1,110.0,0.1
+2026-08-04,West,Electronics,4K Monitor,2,299.0,0.05
+2026-08-04,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-04,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-04,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-04,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-04,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-05,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-05,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-05,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-05,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-05,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-05,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-05,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-05,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-05,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-05,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-05,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-05,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-05,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-05,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-05,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-05,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-05,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-05,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-05,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-05,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-05,South,Grocery,Granola,3,8.5,0.0
+2026-08-05,South,Grocery,Granola,3,8.5,0.0
+2026-08-05,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-05,West,Apparel,Running Shoes,1,110.0,0.1
+2026-08-05,West,Electronics,4K Monitor,2,299.0,0.05
+2026-08-05,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-05,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-05,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-05,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-06,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-06,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-06,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-06,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-06,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-06,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-06,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-06,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-06,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-06,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-06,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-06,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-06,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-06,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-06,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-06,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-06,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-06,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-06,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-06,South,Grocery,Granola,3,8.5,0.0
+2026-08-06,South,Grocery,Granola,3,8.5,0.0
+2026-08-06,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-06,West,Apparel,Running Shoes,1,110.0,0.1
+2026-08-06,West,Electronics,4K Monitor,2,299.0,0.05
+2026-08-06,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-06,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-06,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-06,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-07,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-07,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-07,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-07,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-07,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-07,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-07,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-07,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-07,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-07,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-07,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-07,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-07,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-07,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-07,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-07,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-07,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-07,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-07,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-07,South,Grocery,Granola,3,8.5,0.0
+2026-08-07,South,Grocery,Granola,3,8.5,0.0
+2026-08-07,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-07,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-07,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-07,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-08,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-08,East,Electronics,4K Monitor,2,299.0,0.05
+2026-08-08,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-08,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-08-08,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-08,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-08,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-08,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-08,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-08,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-08,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-08,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-08,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-08,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-08-08,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-08,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-08,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-08,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-08,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-08,South,Grocery,Granola,3,8.5,0.0
+2026-08-08,South,Grocery,Granola,3,8.5,0.0
+2026-08-08,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-08,West,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-08,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-08,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-09,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-09,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-09,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-09,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-09,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-09,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-09,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-09,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-09,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-09,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-09,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-09,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-09,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-09,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-09,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-09,South,Grocery,Granola,3,8.5,0.0
+2026-08-09,South,Grocery,Granola,3,8.5,0.0
+2026-08-09,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-09,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-09,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-10,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-10,East,Electronics,EarBuds X2,1,79.0,0.1
+2026-08-10,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-10,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-10,North,Apparel,Running Shoes,1,110.0,0.1
+2026-08-10,North,Electronics,4K Monitor,2,299.0,0.05
+2026-08-10,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-10,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-10,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-10,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-10,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-10,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-10,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-10,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-10,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-10,South,Grocery,Granola,3,8.5,0.0
+2026-08-10,South,Grocery,Granola,3,8.5,0.0
+2026-08-10,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-10,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-10,West,Home,Desk Lamp,1,42.0,0.0
+2026-08-11,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-11,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-11,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-11,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-11,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-11,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-11,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-11,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-11,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-11,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-11,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-11,South,Grocery,Granola,3,8.5,0.0
+2026-08-11,South,Grocery,Granola,3,8.5,0.0
+2026-08-11,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-11,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-12,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-12,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-12,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-12,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-12,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-12,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-12,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-12,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-12,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-12,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-12,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-12,South,Grocery,Granola,3,8.5,0.0
+2026-08-12,South,Grocery,Granola,3,8.5,0.0
+2026-08-12,South,Home,Coffee Maker,1,89.0,0.05
+2026-08-12,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-13,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-13,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-13,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-13,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-13,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-13,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-13,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-13,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-13,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-13,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-13,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-13,South,Grocery,Granola,3,8.5,0.0
+2026-08-13,South,Grocery,Granola,3,8.5,0.0
+2026-08-13,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-14,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-14,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-14,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-14,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-14,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-14,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-14,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-14,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-14,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-14,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-14,South,Grocery,Granola,3,8.5,0.0
+2026-08-14,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-15,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-15,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-15,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-15,North,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-15,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-15,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-15,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-15,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-15,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-08-15,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-15,South,Grocery,Granola,3,8.5,0.0
+2026-08-15,West,Grocery,Olive Oil,2,18.0,0.0
+2026-08-16,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-16,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-16,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-16,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-16,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-16,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-16,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-16,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-16,South,Grocery,Granola,3,8.5,0.0
+2026-08-17,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-17,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-17,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-17,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-17,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-17,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-17,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-17,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-17,South,Grocery,Granola,3,8.5,0.0
+2026-08-18,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-18,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-18,East,Home,Throw Blanket,1,35.0,0.0
+2026-08-18,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-18,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-18,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-18,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-18,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-18,South,Grocery,Granola,3,8.5,0.0
+2026-08-19,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-19,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-19,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-19,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-19,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-19,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-19,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-19,South,Grocery,Granola,3,8.5,0.0
+2026-08-20,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-20,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-20,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-20,North,Home,Desk Lamp,1,42.0,0.0
+2026-08-20,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-20,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-20,South,Electronics,USB-C Hub,2,45.0,0.05
+2026-08-20,South,Grocery,Granola,3,8.5,0.0
+2026-08-21,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-21,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-21,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-21,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-21,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-21,South,Grocery,Granola,3,8.5,0.0
+2026-08-22,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-22,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-22,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-22,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-22,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-22,South,Grocery,Granola,3,8.5,0.0
+2026-08-23,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-23,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-23,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-23,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-23,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-23,South,Grocery,Granola,3,8.5,0.0
+2026-08-24,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-24,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-24,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-24,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-24,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-24,South,Grocery,Granola,3,8.5,0.0
+2026-08-25,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-25,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-25,North,Grocery,Olive Oil,2,18.0,0.0
+2026-08-25,South,Electronics,4K Monitor,2,299.0,0.05
+2026-08-25,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-25,South,Grocery,Granola,3,8.5,0.0
+2026-08-26,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-26,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-26,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-26,South,Grocery,Granola,3,8.5,0.0
+2026-08-27,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-08-27,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-08-27,South,Electronics,EarBuds X2,2,79.0,0.1
+2026-08-27,South,Grocery,Granola,3,8.5,0.0
+2026-09-01,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-01,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-01,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-01,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-01,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-01,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-01,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-01,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-01,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-01,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-01,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-01,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-01,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-01,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-01,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-01,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-01,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-01,South,Electronics,4K Monitor,1,299.0,0.05
+2026-09-01,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-01,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-01,South,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-01,South,Grocery,Granola,3,8.5,0.0
+2026-09-01,South,Grocery,Granola,3,8.5,0.0
+2026-09-01,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-01,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-01,West,Electronics,4K Monitor,2,299.0,0.05
+2026-09-01,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-01,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-01,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-01,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-01,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-02,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-02,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-02,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-02,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-02,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-02,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-02,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-02,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-02,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-02,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-02,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-02,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-02,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-02,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-02,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-02,South,Electronics,4K Monitor,1,299.0,0.05
+2026-09-02,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-02,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-02,South,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-02,South,Grocery,Granola,3,8.5,0.0
+2026-09-02,South,Grocery,Granola,3,8.5,0.0
+2026-09-02,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-02,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-02,West,Electronics,4K Monitor,2,299.0,0.05
+2026-09-02,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-02,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-02,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-02,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-02,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-03,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-03,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-03,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-03,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-03,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-03,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-03,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-03,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-03,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-03,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-03,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-03,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-03,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-03,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-03,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-03,South,Electronics,4K Monitor,1,299.0,0.05
+2026-09-03,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-03,South,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-03,South,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-03,South,Grocery,Granola,3,8.5,0.0
+2026-09-03,South,Grocery,Granola,3,8.5,0.0
+2026-09-03,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-03,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-03,West,Electronics,4K Monitor,2,299.0,0.05
+2026-09-03,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-03,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-03,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-03,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-03,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-04,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-04,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-04,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-04,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-04,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-04,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-04,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-04,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-04,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-04,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-04,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-04,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-04,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-04,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-04,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-04,South,Electronics,4K Monitor,1,299.0,0.05
+2026-09-04,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-04,South,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-04,South,Grocery,Granola,3,8.5,0.0
+2026-09-04,South,Grocery,Granola,3,8.5,0.0
+2026-09-04,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-04,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-04,West,Electronics,4K Monitor,2,299.0,0.05
+2026-09-04,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-04,West,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-04,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-04,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-04,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-05,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-05,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-05,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-05,East,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-05,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-05,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-05,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-05,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-05,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-05,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-05,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-05,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-05,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-05,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-05,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-05,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-05,South,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-05,South,Grocery,Granola,3,8.5,0.0
+2026-09-05,South,Grocery,Granola,3,8.5,0.0
+2026-09-05,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-05,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-05,West,Electronics,4K Monitor,2,299.0,0.05
+2026-09-05,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-05,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-05,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-05,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-06,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-06,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-06,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-06,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-06,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-06,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-06,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-06,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-06,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-06,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-06,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-06,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-06,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-06,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-06,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-06,South,Grocery,Granola,3,8.5,0.0
+2026-09-06,South,Grocery,Granola,3,8.5,0.0
+2026-09-06,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-06,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-06,West,Electronics,4K Monitor,2,299.0,0.05
+2026-09-06,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-06,West,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-06,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-06,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-07,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-07,East,Electronics,4K Monitor,2,299.0,0.05
+2026-09-07,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-07,East,Electronics,USB-C Hub,1,45.0,0.05
+2026-09-07,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-07,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-07,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-07,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-07,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-07,North,Electronics,Smart Speaker,1,129.0,0.0
+2026-09-07,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-07,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-07,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-07,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-07,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-07,South,Grocery,Granola,3,8.5,0.0
+2026-09-07,South,Grocery,Granola,3,8.5,0.0
+2026-09-07,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-07,West,Apparel,Running Shoes,1,110.0,0.1
+2026-09-07,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-07,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-07,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-08,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-08,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-08,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-08,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-08,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-08,North,Electronics,4K Monitor,2,299.0,0.05
+2026-09-08,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-08,North,Electronics,USB-C Hub,2,45.0,0.05
+2026-09-08,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-08,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-08,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-08,South,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-08,South,Grocery,Granola,3,8.5,0.0
+2026-09-08,South,Grocery,Granola,3,8.5,0.0
+2026-09-08,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-08,West,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-08,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-08,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-09,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-09,East,Electronics,EarBuds X2,1,79.0,0.25
+2026-09-09,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-09,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-09,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-09,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-09,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-09,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-09,South,Apparel,Rain Jacket,1,95.0,0.05
+2026-09-09,South,Grocery,Granola,3,8.5,0.0
+2026-09-09,South,Grocery,Granola,3,8.5,0.0
+2026-09-09,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-09,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-09,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-10,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-10,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-10,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-10,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-10,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-10,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-10,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-10,South,Grocery,Granola,3,8.5,0.0
+2026-09-10,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-10,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-10,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-11,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-11,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-11,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-11,North,Apparel,Running Shoes,1,110.0,0.1
+2026-09-11,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-11,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-11,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-11,South,Grocery,Granola,3,8.5,0.0
+2026-09-11,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-11,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-11,West,Home,Desk Lamp,1,42.0,0.0
+2026-09-12,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-12,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-12,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-12,North,Electronics,EarBuds X2,2,79.0,0.25
+2026-09-12,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-12,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-12,South,Grocery,Granola,3,8.5,0.0
+2026-09-12,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-12,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-13,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-13,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-13,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-13,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-13,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-13,South,Grocery,Granola,3,8.5,0.0
+2026-09-13,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-13,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-14,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-14,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-14,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-14,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-14,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-14,South,Grocery,Granola,3,8.5,0.0
+2026-09-14,South,Home,Coffee Maker,1,89.0,0.05
+2026-09-14,West,Grocery,Olive Oil,2,18.0,0.0
+2026-09-15,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-15,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-15,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-15,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-15,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-15,South,Grocery,Granola,3,8.5,0.0
+2026-09-16,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-16,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-16,East,Home,Throw Blanket,1,35.0,0.0
+2026-09-16,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-16,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-16,South,Grocery,Granola,3,8.5,0.0
+2026-09-17,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-17,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-17,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-17,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-17,South,Grocery,Granola,3,8.5,0.0
+2026-09-18,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-18,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-18,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-18,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-18,South,Grocery,Granola,3,8.5,0.0
+2026-09-19,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-19,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-19,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-19,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-19,South,Grocery,Granola,3,8.5,0.0
+2026-09-20,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-20,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-20,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-20,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-20,South,Grocery,Granola,3,8.5,0.0
+2026-09-21,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-21,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-21,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-21,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-21,South,Grocery,Granola,3,8.5,0.0
+2026-09-22,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-22,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-22,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-22,North,Home,Desk Lamp,1,42.0,0.0
+2026-09-22,South,Grocery,Granola,3,8.5,0.0
+2026-09-23,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-23,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-23,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-23,South,Grocery,Granola,3,8.5,0.0
+2026-09-24,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-24,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-24,North,Grocery,Olive Oil,2,18.0,0.0
+2026-09-24,South,Grocery,Granola,3,8.5,0.0
+2026-09-25,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-25,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-25,South,Grocery,Granola,3,8.5,0.0
+2026-09-26,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-26,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-26,South,Grocery,Granola,3,8.5,0.0
+2026-09-27,East,Apparel,Cotton Tee,2,25.0,0.0
+2026-09-27,East,Grocery,Sparkling Water,4,6.0,0.0
+2026-09-27,South,Grocery,Granola,3,8.5,0.0
+2026-10-06,North,Electronics,Smart Speaker,3,129.0,0.0
+2026-10-07,North,Home,Throw Blanket,1,35.0,0.0
+2026-10-08,North,Apparel,Rain Jacket,2,95.0,0.0
+2026-10-09,North,Grocery,Granola,3,8.5,0.05
+2026-10-10,South,Electronics,EarBuds X2,1,79.0,0.0
+2026-10-11,South,Home,Coffee Maker,2,89.0,0.0
+2026-10-12,South,Apparel,Running Shoes,3,110.0,0.0
+2026-10-13,South,Grocery,Sparkling Water,1,6.0,0.05
+2026-10-14,East,Electronics,USB-C Hub,2,45.0,0.0
+2026-10-15,East,Home,Desk Lamp,3,42.0,0.0
+2026-10-16,East,Apparel,Cotton Tee,1,25.0,0.0
+2026-10-17,East,Grocery,Olive Oil,2,18.0,0.05
+2026-10-18,West,Electronics,Smart Speaker,3,129.0,0.0
+2026-10-19,West,Home,Throw Blanket,1,35.0,0.0
+2026-10-20,West,Apparel,Rain Jacket,2,95.0,0.0
+2026-10-21,West,Grocery,Granola,3,8.5,0.05
+2026-11-01,South,Apparel,Cotton Tee,1,25.0,0.0
+2026-11-02,South,Grocery,Olive Oil,2,18.0,0.05
+2026-11-03,East,Electronics,Smart Speaker,3,129.0,0.0
+2026-11-04,East,Home,Throw Blanket,1,35.0,0.0
+2026-11-05,East,Apparel,Rain Jacket,2,95.0,0.0
+2026-11-06,East,Grocery,Granola,3,8.5,0.05
+2026-11-07,West,Electronics,EarBuds X2,1,79.0,0.0
+2026-11-08,West,Home,Coffee Maker,2,89.0,0.0
+2026-11-09,West,Apparel,Running Shoes,3,110.0,0.0
+2026-11-10,West,Grocery,Sparkling Water,1,6.0,0.05
+2026-11-22,North,Electronics,EarBuds X2,1,79.0,0.0
+2026-11-23,North,Home,Coffee Maker,2,89.0,0.0
+2026-11-24,North,Apparel,Running Shoes,3,110.0,0.0
+2026-11-25,North,Grocery,Sparkling Water,1,6.0,0.05
+2026-11-26,South,Electronics,USB-C Hub,2,45.0,0.0
+2026-11-27,South,Home,Desk Lamp,3,42.0,0.0
+2026-12-11,North,Electronics,USB-C Hub,2,45.0,0.0
+2026-12-12,North,Home,Desk Lamp,3,42.0,0.0
+2026-12-13,North,Apparel,Cotton Tee,1,25.0,0.0
+2026-12-14,North,Grocery,Olive Oil,2,18.0,0.05
+2026-12-15,South,Electronics,Smart Speaker,3,129.0,0.0
+2026-12-16,South,Home,Throw Blanket,1,35.0,0.0
+2026-12-17,South,Apparel,Rain Jacket,2,95.0,0.0
+2026-12-18,South,Grocery,Granola,3,8.5,0.05
+2026-12-19,East,Electronics,EarBuds X2,1,79.0,0.0
+2026-12-20,East,Home,Coffee Maker,2,89.0,0.0
+2026-12-21,East,Apparel,Running Shoes,3,110.0,0.0
+2026-12-22,East,Grocery,Sparkling Water,1,6.0,0.05
+2026-12-23,West,Electronics,USB-C Hub,2,45.0,0.0
+2026-12-24,West,Home,Desk Lamp,3,42.0,0.0
+2026-12-25,West,Apparel,Cotton Tee,1,25.0,0.0
+2026-12-26,West,Grocery,Olive Oil,2,18.0,0.05
