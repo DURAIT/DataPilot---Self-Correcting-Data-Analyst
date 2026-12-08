@@ -57,24 +57,24 @@ backend/data/sales_2026.xlsx   Sales and Targets sheets
 
 ## VS Code
 
+Supported Python is **3.12.x**. The dependency pins in `backend/requirements.txt` are resolved for that version, including Windows 64-bit wheels.
+
 1. Install Python 3.12, Node.js 20 or newer, and the VS Code Python extension.
 2. Open this folder. If you want the full stack, also install Docker Desktop.
 3. Create the virtualenv (commands below) and choose it as the interpreter: `.venv` on macOS/Linux, `.venv\Scripts\python.exe` on Windows.
 4. Copy `.env.example` to `.env`. Leave `OPENAI_API_KEY` empty to use demo mode.
-5. Two terminals: one for the API, one for the website.
+5. Two terminals: one for the API, one for the website. In each terminal, activate the same venv before you start the API.
 
 ### macOS and Linux
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r backend/requirements.txt
-
-# terminal 1, from the repo root, with the venv active
 cd backend
-uvicorn app.main:app --reload --port 8000
+pip install -r requirements.txt
+python -m uvicorn app.main:app --reload --port 8000
 
-# terminal 2
+# terminal 2, from the repo root, venv optional
 cd frontend
 npm install
 npm run dev
@@ -84,20 +84,32 @@ Open http://localhost:5173. Click **Use sales_2026.csv**, leave the sample quest
 
 ### Windows (PowerShell)
 
+`python` in these commands must be Python 3.12. Check with `python --version` before you create the venv. If that prints another version, install 3.12 and open a new terminal, or create the venv with `py -3.12 -m venv .venv` instead.
+
 ```powershell
-py -3.12 -m venv .venv
+cd path\to\DataPilot
+python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install -r backend\requirements.txt
-
-# terminal 1
 cd backend
-uvicorn app.main:app --reload --port 8000
+pip install -r requirements.txt
+python -m uvicorn app.main:app --reload --port 8000
+```
 
-# terminal 2
-cd frontend
+Second terminal, for the website:
+
+```powershell
+cd path\to\DataPilot\frontend
 npm install
 npm run dev
 ```
+
+If PowerShell refuses to run `Activate.ps1`, run this once in that window and then activate again:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+The prompt should show `(.venv)`. `python -m uvicorn` uses that venv's Python. A bare `uvicorn` command can come from a global install, which does not have these packages. The usual result is `ModuleNotFoundError: No module named 'autogen_agentchat'`.
 
 The API sets the Windows Proactor event loop so the sandbox can start a process. If a local sandbox run ever fails with a subprocess error, use Docker mode instead (`SANDBOX_MODE=docker` and `docker compose up --build`).
 
