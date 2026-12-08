@@ -117,7 +117,7 @@ The prompt should show `(.venv)`. `python -m uvicorn` uses that venv's Python. A
 python -m uvicorn --app-dir backend app.main:app --reload --port 8000
 ```
 
-The API sets the Windows Proactor event loop so the sandbox can start a process. If a local sandbox run ever fails with a subprocess error, use Docker mode instead (`SANDBOX_MODE=docker` and `docker compose up --build`).
+If the Executor says the script ran longer than 45 seconds, the child process did not exit. On Windows that usually means Matplotlib tried to open a window, or the script inherited the server's console pipe and waited on it. The sandbox now starts the script with `stdin` closed, `MPLBACKEND=Agg`, and `sys.executable` (the venv's Python). It uses `subprocess.run` on a worker thread, because `uvicorn --reload` installs the Selector event loop, and that loop cannot start asyncio subprocesses (`NotImplementedError`). A timeout stops the team with a plain error instead of looping until the 12-message limit. If a local sandbox run still fails, use Docker mode (`SANDBOX_MODE=docker` and `docker compose up --build`).
 
 SQLite is the default database for this laptop path. You do not need PostgreSQL installed. Docker Compose switches the API to PostgreSQL.
 

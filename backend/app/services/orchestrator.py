@@ -16,6 +16,7 @@ from sqlalchemy import select
 from app.agents.demo_runner import run_demo
 from app.agents.human import human_says
 from app.agents.live_runner import LiveModeError, run_live
+from app.agents.review import explain_stop
 from app.config import get_settings
 from app.database import session_factory
 from app.inspect_data import materialize_dataset
@@ -130,7 +131,9 @@ async def _execute(hub: RunHub, run_id: str, followup: bool) -> None:
             final_answer=outcome.answer,
             result=outcome.result,
             suggested=outcome.suggested_followup,
-            error=None if outcome.approved else (outcome.stop_reason or "The team stopped before approval."),
+            error=None
+            if outcome.approved
+            else explain_stop(outcome.stop_reason, timed_out=outcome.timed_out),
         )
     except Exception as exc:
         message = str(exc) or exc.__class__.__name__

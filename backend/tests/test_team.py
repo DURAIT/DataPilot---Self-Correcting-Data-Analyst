@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import pytest
 from autogen_agentchat.agents import CodeExecutorAgent
-from autogen_agentchat.conditions import MaxMessageTermination, TextMentionTermination
 from autogen_agentchat.messages import TextMessage
 from autogen_agentchat.teams import RoundRobinGroupChat, SelectorGroupChat
 from autogen_ext.models.openai import OpenAIChatCompletionClient
@@ -18,12 +17,14 @@ from app.sandbox import work_dir_for
 async def test_termination_is_approved_or_twelve_messages():
     termination = build_termination(12)
     assert type(termination).__name__ == "OrTerminationCondition"
-    inner = termination._conditions
-    assert isinstance(inner[0], TextMentionTermination)
-    assert isinstance(inner[1], MaxMessageTermination)
     stop = await termination([TextMessage(content="Decision: APPROVED", source="Reviewer")])
     assert stop is not None
     assert "APPROVED" in stop.content
+
+    timeout_stop = build_termination(12)
+    stop = await timeout_stop([TextMessage(content="DATAPILOT_STOP", source="Reviewer")])
+    assert stop is not None
+    assert "DATAPILOT_STOP" in stop.content
 
     fresh = build_termination(2)
     assert await fresh([TextMessage(content="still working", source="Coder")]) is None

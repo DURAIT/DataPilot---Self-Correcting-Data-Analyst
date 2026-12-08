@@ -18,6 +18,7 @@ import asyncio
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 from dataclasses import dataclass
@@ -86,10 +87,26 @@ def _snapshot(root: Path) -> set[Path]:
     return {path.resolve() for path in root.rglob("*") if path.is_file()}
 
 
-def _guard_escape(root: Path, work: Path, before: set[Path]) -> str | None:
-    """Delete files the script created outside its own run folder."""
+def _matplotlib_cache() -> Path:
+    return sandbox_root() / ".matplotlib"
 
-    escaped = [path for path in _snapshot(root) - before if work not in path.parents]
+
+def _guard_escape(root: Path, work: Path, before: set[Path]) -> str | None:
+    """Delete files the script created outside its own run folder.
+
+    The Matplotlib font cache is the one exception. It lives next to the
+    run folders so the first chart on Windows can build it once. It is
+    not analysis output and it is not an escape.
+    """
+
+    cache = _matplotlib_cache()
+    escaped: list[Path] = []
+    for path in _snapshot(root) - before:
+        if work in path.parents or path == work:
+            continue
+        if cache in path.parents or path == cache:
+            continue
+        escaped.append(path)
     if not escaped:
         return None
     for path in escaped:
@@ -109,30 +126,73 @@ async def run_code(work: Path, code: str, filename: str = "analysis.py", timeout
     return await _run_local(work, script, timeout)
 
 
+def _child_env(work: Path) -> dict[str, str]:
+    """Environment for one analysis process.
+
+    Matplotlib's default backend on Windows is TkAgg. Importing it opens a
+    GUI and waits. The child also used to inherit the parent's stdin. Under
+    uvicorn that stdin is a pipe, and on Windows the pipe is overlapped, so
+    a heavier import (matplotlib) can block forever. Agg never opens a
+    window. DEVNULL means the script cannot wait on the console.
+    """
+
+    env = clean_child_env()
+    env["MPLBACKEND"] = "Agg"
+    cache = _matplotlib_cache()
+    cache.mkdir(parents=True, exist_ok=True)
+    env["MPLCONFIGDIR"] = str(cache)
+    # The font cache lives next to the run folders, not inside one run,
+    # so the first chart pays to build it and the next run reuses it.
+    env["PYTHONEXECUTABLE"] = sys.executable
+    return env
+
+
+def _launch_kwargs() -> dict[str, object]:
+    """Flags that keep a Windows console or GUI from attaching to the child."""
+
+    if sys.platform != "win32":
+        return {}
+    return {"creationflags": subprocess.CREATE_NO_WINDOW}
+
+
+def _execute_in_sandbox(work: Path, script: Path, timeout: int) -> ExecutionOutcome:
+    """Run the script with the venv interpreter. Does not use asyncio subprocess.
+
+    uvicorn --reload on Windows installs the Selector event loop, which
+    raises NotImplementedError for asyncio subprocesses. subprocess.run
+    works on that loop when it is called from a worker thread.
+    """
+
+    try:
+        completed = subprocess.run(
+            [sys.executable, script.name],
+            cwd=str(work),
+            env=_child_env(work),
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=timeout,
+            check=False,
+            **_launch_kwargs(),
+        )
+    except subprocess.TimeoutExpired:
+        return ExecutionOutcome(124, f"Timeout: the script ran longer than {timeout} seconds.")
+    output = _trim((completed.stderr or b"").decode(errors="replace") + (completed.stdout or b"").decode(errors="replace"))
+    return ExecutionOutcome(completed.returncode if completed.returncode is not None else 1, output)
+
+
 async def _run_local(work: Path, script: Path, timeout: int) -> ExecutionOutcome:
     root = sandbox_root()
     before = _snapshot(root)
-    process = await asyncio.create_subprocess_exec(
-        sys.executable,
-        script.name,
-        cwd=str(work),
-        env=clean_child_env(),
-        stdout=asyncio.subprocess.PIPE,
-        stderr=asyncio.subprocess.PIPE,
-    )
-    try:
-        stdout, stderr = await asyncio.wait_for(process.communicate(), timeout)
-    except asyncio.TimeoutError:
-        process.kill()
-        await process.wait()
-        return ExecutionOutcome(124, f"Timeout: the script ran longer than {timeout} seconds.")
-    output = _trim(stderr.decode(errors="replace") + stdout.decode(errors="replace"))
+    outcome = await asyncio.to_thread(_execute_in_sandbox, work, script, timeout)
+    if outcome.exit_code == 124:
+        return outcome
     escape = _guard_escape(root, work, before)
-    exit_code = process.returncode if process.returncode is not None else 1
     if escape:
-        output = f"{output}\n{escape}".strip()
-        exit_code = 1 if exit_code == 0 else exit_code
-    return ExecutionOutcome(exit_code, output)
+        output = f"{outcome.output}\n{escape}".strip()
+        exit_code = 1 if outcome.exit_code == 0 else outcome.exit_code
+        return ExecutionOutcome(exit_code, output)
+    return outcome
 
 
 def _heartbeat_path() -> Path:

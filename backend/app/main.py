@@ -4,8 +4,11 @@ Start it from the backend folder:
 
     uvicorn app.main:app --reload --port 8000
 
-On Windows the sandbox starts real processes, so the event loop has to
-be the Proactor loop. Setting the policy here covers `python -m` as well.
+On Windows, uvicorn --reload switches the process to the Selector event
+loop, which cannot start asyncio subprocesses. The sandbox does not use
+that API: it runs the script with subprocess.run on a worker thread,
+stdin closed, and Matplotlib forced onto the Agg backend. The policy
+below still prefers Proactor for anything else that spawns a process.
 """
 
 from __future__ import annotations

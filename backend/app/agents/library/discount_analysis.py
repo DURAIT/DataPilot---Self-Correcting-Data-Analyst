@@ -6,10 +6,12 @@ Standalone sandbox script. Reads sales.csv in the current directory.
 from __future__ import annotations
 
 import json
+import os
 
+os.environ["MPLBACKEND"] = "Agg"
 import matplotlib
 
-matplotlib.use("Agg")
+matplotlib.use("Agg", force=True)
 import matplotlib.pyplot as plt
 import pandas as pd
 

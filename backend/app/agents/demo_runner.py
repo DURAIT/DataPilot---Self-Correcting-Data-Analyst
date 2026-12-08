@@ -42,6 +42,7 @@ class RunOutcome:
     result: dict | None
     stop_reason: str
     suggested_followup: str
+    timed_out: bool = False
 
 
 def choose_analysis(question: str) -> str:
@@ -155,6 +156,7 @@ async def run_demo(
             model_client=model_client,
         )
         stop_reason = ""
+        timed_out = False
         task = (
             f"Question: {question}\n"
             "The file sales.csv is in the working directory. "
@@ -167,6 +169,8 @@ async def run_demo(
                     continue
                 event = event_from_agent_item(item)
                 if event is not None:
+                    if event.get("agent") == "Executor" and "Timeout:" in str(event.get("content", "")):
+                        timed_out = True
                     await emit(event)
         finally:
             if model_client is not None:
@@ -182,6 +186,7 @@ async def run_demo(
         result=reviewer.last_result,
         stop_reason=stop_reason,
         suggested_followup=suggested,
+        timed_out=timed_out,
     )
 
 
