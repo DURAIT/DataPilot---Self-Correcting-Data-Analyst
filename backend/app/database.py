@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from sqlalchemy.ext.asyncio import AsyncEngine, AsyncSession, async_sessionmaker, create_async_engine
 
-from app.config import get_settings
+from app.config import get_settings, prepare_database_url
 from app.models import Base
 
 _engine: AsyncEngine | None = None
@@ -19,7 +19,9 @@ _engine_url: str | None = None
 
 def get_engine() -> AsyncEngine:
     global _engine, _sessionmaker, _engine_url
-    url = get_settings().database_url
+    # Relative sqlite URLs are anchored at the repo root, and the parent
+    # folder is created here so the first connection can open the file.
+    url = prepare_database_url(get_settings().database_url)
     if _engine is not None and _engine_url == url:
         return _engine
     connect_args = {"check_same_thread": False} if url.startswith("sqlite") else {}

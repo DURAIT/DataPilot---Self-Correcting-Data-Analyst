@@ -111,6 +111,12 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 The prompt should show `(.venv)`. `python -m uvicorn` uses that venv's Python. A bare `uvicorn` command can come from a global install, which does not have these packages. The usual result is `ModuleNotFoundError: No module named 'autogen_agentchat'`.
 
+`sqlite3.OperationalError: unable to open database file` on startup means the SQLite path could not be created. Copy `.env.example` to `.env` in the repo root. `DATABASE_URL=sqlite+aiosqlite:///./backend/datapilot.db` is relative to that repo root, so the file is `<repo>\backend\datapilot.db` whether you start the server in the repo root or in `backend\`. The same rule applies to `SANDBOX_ROOT` and `DATA_DIR`. From the repo root, point uvicorn at the package with `--app-dir backend`:
+
+```powershell
+python -m uvicorn --app-dir backend app.main:app --reload --port 8000
+```
+
 The API sets the Windows Proactor event loop so the sandbox can start a process. If a local sandbox run ever fails with a subprocess error, use Docker mode instead (`SANDBOX_MODE=docker` and `docker compose up --build`).
 
 SQLite is the default database for this laptop path. You do not need PostgreSQL installed. Docker Compose switches the API to PostgreSQL.
