@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
+from sqlalchemy.engine.url import make_url
 
 
 def find_repo_root() -> Path:
@@ -64,17 +65,17 @@ class Settings(BaseSettings):
 
     @property
     def sandbox_path(self) -> Path:
-        path = Path(self.sandbox_root)
-        if not path.is_absolute():
-            path = REPO_ROOT / path
-        return path
+        return anchored_path(self.sandbox_root)
 
     @property
     def data_path(self) -> Path:
-        path = Path(self.data_dir)
-        if not path.is_absolute():
-            path = REPO_ROOT / path
-        return path
+        return anchored_path(self.data_dir)
+
+    @property
+    def resolved_database_url(self) -> str:
+        """SQLite file URL with a relative path rewritten under the repo root."""
+
+        return resolve_database_url(self.database_url)
 
     @property
     def sample_csv(self) -> Path:
@@ -89,6 +90,66 @@ def get_settings() -> Settings:
     """Read settings fresh so tests can change environment variables."""
 
     return Settings()
+
+
+def path_is_absolute(value: str) -> bool:
+    """True for POSIX absolute paths and for Windows drive paths.
+
+    ``Path.is_absolute()`` on Linux does not treat ``C:/...`` as absolute.
+    The check is written out so a Windows URL stays absolute on every OS.
+    """
+
+    if Path(value).is_absolute():
+        return True
+    return len(value) >= 3 and value[0].isalpha() and value[1] == ":" and value[2] in "/\\"
+
+
+def anchored_path(value: str, root: Path | None = None) -> Path:
+    """Resolve a folder setting against the repo root, not the shell cwd.
+
+    ``./sandbox/runs`` in ``.env`` means ``<repo>/sandbox/runs`` whether
+    uvicorn was started in the repo root or in ``backend/``.
+    """
+
+    if path_is_absolute(value):
+        return Path(value).resolve()
+    anchor = (root or REPO_ROOT).resolve()
+    relative = value.replace("\\", "/")
+    return (anchor / relative).resolve()
+
+
+def resolve_database_url(url: str, root: Path | None = None) -> str:
+    """Rewrite a relative SQLite URL so the file lives under ``root``.
+
+    ``sqlite+aiosqlite:///./backend/datapilot.db`` is relative to the
+    process working directory if it is passed through unchanged. Launching
+    from ``backend/`` would open ``backend/backend/datapilot.db`` and SQLite
+    raises ``unable to open database file`` when that folder does not exist.
+    Postgres URLs, ``:memory:``, and absolute SQLite paths are unchanged.
+    """
+
+    if not url.startswith("sqlite"):
+        return url
+    parsed = make_url(url)
+    database = parsed.database
+    if not database or database == ":memory:":
+        return url
+    if path_is_absolute(database):
+        return url
+    absolute = anchored_path(database, root)
+    return str(parsed.set(database=absolute.as_posix()))
+
+
+def prepare_database_url(url: str, root: Path | None = None) -> str:
+    """Resolve the URL and create the parent folder before SQLite connects."""
+
+    resolved = resolve_database_url(url, root)
+    if not resolved.startswith("sqlite"):
+        return resolved
+    database = make_url(resolved).database
+    if database and database != ":memory:":
+        Path(database).parent.mkdir(parents=True, exist_ok=True)
+    return resolved
 
 
 def clean_child_env() -> dict[str, str]:
