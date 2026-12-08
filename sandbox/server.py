@@ -38,15 +38,20 @@ def run_script(work: Path, filename: str, timeout: int) -> dict[str, object]:
         "PYTHONDONTWRITEBYTECODE": "1",
         "PYTHONUTF8": "1",
     }
+    extras: dict[str, object] = {}
+    if sys.platform == "win32":
+        extras["creationflags"] = subprocess.CREATE_NO_WINDOW
     try:
         completed = subprocess.run(
             [sys.executable, script.name],
             cwd=str(work),
             env=env,
+            stdin=subprocess.DEVNULL,
             capture_output=True,
             text=True,
             timeout=timeout,
             check=False,
+            **extras,
         )
     except subprocess.TimeoutExpired:
         return {"exit_code": 124, "output": f"Timeout: the script ran longer than {timeout} seconds."}

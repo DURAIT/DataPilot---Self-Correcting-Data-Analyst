@@ -91,10 +91,11 @@ async def run_live(
     combined = "\n".join(executor_chunks)
     result = parse_result_block(combined)
     answer = prose_from_output(combined)
-    if not answer and reviewer_chunks:
+    timed_out = any("Timeout:" in chunk for chunk in executor_chunks) or "DATAPILOT_STOP" in (stop_reason or "")
+    if not answer and reviewer_chunks and not timed_out:
         answer = reviewer_chunks[-1].replace("Decision: APPROVED", "").strip()
     # Stop reason is "Text 'APPROVED' mentioned" when the reviewer used the word.
-    approved = "APPROVED" in (stop_reason or "")
+    approved = "APPROVED" in (stop_reason or "") and "DATAPILOT_STOP" not in (stop_reason or "")
     suggested = SUGGESTED_FOLLOWUP if (result or {}).get("kind") == "category_drop" else ""
     return RunOutcome(
         approved=approved,
@@ -102,4 +103,5 @@ async def run_live(
         result=result,
         stop_reason=stop_reason,
         suggested_followup=suggested,
+        timed_out=timed_out,
     )

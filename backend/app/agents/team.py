@@ -30,10 +30,19 @@ from app.sandbox import ExecutionOutcome, run_code, write_script
 
 
 def build_termination(max_messages: int | None = None) -> TerminationCondition:
-    """The stop rule from the spec: the Reviewer says APPROVED, or 12 messages."""
+    """The stop rule from the spec: the Reviewer says APPROVED, or 12 messages.
+
+    DATAPILOT_STOP is an extra brake. A sandbox timeout is not a code bug,
+    so the reviewer says this instead of sending the same script around
+    until the 12-message limit.
+    """
 
     limit = max_messages if max_messages is not None else get_settings().max_messages
-    return TextMentionTermination("APPROVED") | MaxMessageTermination(limit)
+    return (
+        TextMentionTermination("APPROVED")
+        | TextMentionTermination("DATAPILOT_STOP")
+        | MaxMessageTermination(limit)
+    )
 
 
 def approve_python_only(request: ApprovalRequest) -> ApprovalResponse:

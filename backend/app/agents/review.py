@@ -40,13 +40,51 @@ def prose_from_output(output: str) -> str:
     return " ".join(lines).strip()
 
 
+# The team stops when it sees this token. It is not a code fix.
+STOP_TOKEN = "DATAPILOT_STOP"
+
+
+def is_sandbox_timeout(output: str) -> bool:
+    return "Timeout:" in output or "exit code: 124" in output or "exit code 124" in output
+
+
+def explain_stop(stop_reason: str, *, timed_out: bool = False) -> str:
+    """Turn AutoGen's stop line into a sentence a business owner can read."""
+
+    if timed_out or STOP_TOKEN in (stop_reason or ""):
+        return (
+            "The sandbox stopped the script because it ran longer than the time limit. "
+            "The charts were not finished, so there is no approved answer. "
+            "Run the analysis again. If it stops in the same place, the script is waiting "
+            "on a window or on input instead of printing the result."
+        )
+    if "Maximum number of messages" in (stop_reason or ""):
+        return (
+            "The team used its message limit before the reviewer approved an answer. "
+            "The last script did not get a clean approval, so there is no final number to trust yet."
+        )
+    return stop_reason or "The team stopped before approval."
+
+
 def _failed(output: str) -> bool:
-    markers = ("Traceback (most recent call last)", "KeyError", "exited with an error", "Timeout:")
+    markers = ("Traceback (most recent call last)", "KeyError", "exited with an error")
     return any(marker in output for marker in markers)
 
 
 def review_outputs(work: Path, executor_output: str) -> Review:
     """Approve only when the script printed numbers and saved labelled charts."""
+
+    if is_sandbox_timeout(executor_output):
+        return Review(
+            approved=False,
+            message=(
+                "The sandbox stopped the script because it ran longer than the time limit. "
+                "Sending the same script back to the coder would only time out again. "
+                f"{STOP_TOKEN}"
+            ),
+            result=None,
+            answer="",
+        )
 
     if _failed(executor_output) or "Decision: REVISE" in executor_output:
         return Review(

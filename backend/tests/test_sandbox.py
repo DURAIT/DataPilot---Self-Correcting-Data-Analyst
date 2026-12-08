@@ -3,10 +3,13 @@
 from __future__ import annotations
 
 import os
+import subprocess
+import sys
 
 import pytest
 
-from app.sandbox import SandboxError, run_code, sandbox_root, work_dir_for
+from app.agents.review import explain_stop, review_outputs
+from app.sandbox import SandboxError, _execute_in_sandbox, run_code, sandbox_root, work_dir_for
 
 
 @pytest.mark.asyncio
@@ -53,3 +56,74 @@ async def test_only_python_filenames():
     work = work_dir_for("sandbox-name")
     with pytest.raises(SandboxError):
         await run_code(work, "print(1)", "notes.txt")
+
+
+def test_launch_uses_venv_python_closed_stdin_and_agg(monkeypatch, tmp_path):
+    """The Windows hang was a child that inherited stdin and could open Tk."""
+
+    captured: dict[str, object] = {}
+
+    def fake_run(args, **kwargs):
+        captured["args"] = args
+        captured["kwargs"] = kwargs
+
+        class Result:
+            returncode = 0
+            stdout = b"ok\n"
+            stderr = b""
+
+        return Result()
+
+    monkeypatch.setattr("app.sandbox.subprocess.run", fake_run)
+    work = tmp_path / "run"
+    work.mkdir()
+    script = work / "analysis.py"
+    script.write_text("print('ok')\n", encoding="utf-8")
+    outcome = _execute_in_sandbox(work, script, timeout=5)
+    assert outcome.exit_code == 0
+    assert captured["args"] == [sys.executable, "analysis.py"]
+    kwargs = captured["kwargs"]
+    assert kwargs["stdin"] is subprocess.DEVNULL
+    assert kwargs["cwd"] == str(work)
+    assert kwargs["env"]["MPLBACKEND"] == "Agg"
+    assert "OPENAI_API_KEY" not in kwargs["env"]
+    if sys.platform == "win32":
+        assert kwargs["creationflags"] == subprocess.CREATE_NO_WINDOW
+
+
+@pytest.mark.asyncio
+async def test_script_does_not_block_on_stdin_and_uses_agg_backend():
+    work = work_dir_for("sandbox-stdin")
+    code = (
+        "import os, sys\n"
+        "import matplotlib\n"
+        "print('BACKEND=' + matplotlib.get_backend())\n"
+        "print('EXE=' + sys.executable)\n"
+        "print('STDIN=' + repr(sys.stdin.read()))\n"
+    )
+    outcome = await run_code(work, code, "check.py", timeout=20)
+    assert outcome.exit_code == 0, outcome.output
+    assert "BACKEND=Agg" in outcome.output
+    assert f"EXE={sys.executable}" in outcome.output
+    assert "STDIN=''" in outcome.output
+
+
+@pytest.mark.asyncio
+async def test_input_returns_immediately_instead_of_waiting():
+    work = work_dir_for("sandbox-input")
+    outcome = await run_code(work, "print(input())\n", "asks.py", timeout=5)
+    assert outcome.exit_code != 124
+    assert "EOFError" in outcome.output
+
+
+def test_timeout_stops_with_a_clear_message_not_the_message_cap():
+    verdict = review_outputs(work_dir_for("sandbox-review"), "Timeout: the script ran longer than 45 seconds.")
+    assert verdict.approved is False
+    assert "DATAPILOT_STOP" in verdict.message
+    assert "REVISE" not in verdict.message
+    text = explain_stop("Maximum number of messages 12 reached, current message count: 12", timed_out=True)
+    assert "time limit" in text
+    assert "Maximum number of messages" not in text
+    plain = explain_stop("Maximum number of messages 12 reached, current message count: 12", timed_out=False)
+    assert "message limit" in plain
+    assert "12 reached" not in plain

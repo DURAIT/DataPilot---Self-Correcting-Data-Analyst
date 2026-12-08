@@ -176,6 +176,10 @@ def clean_child_env() -> dict[str, str]:
         "PATHEXT",
         "APPDATA",
         "LOCALAPPDATA",
+        # Matplotlib and os.path.expanduser on Windows need the profile.
+        "USERPROFILE",
+        "HOMEDRIVE",
+        "HOMEPATH",
     }
     env = {key: value for key, value in os.environ.items() if key in allow}
     env["MPLBACKEND"] = "Agg"

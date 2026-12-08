@@ -8,11 +8,13 @@ Revenue = units * unit_price * (1 - discount).
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
+os.environ["MPLBACKEND"] = "Agg"
 import matplotlib
 
-matplotlib.use("Agg")
+matplotlib.use("Agg", force=True)
 import matplotlib.pyplot as plt
 import pandas as pd
 
